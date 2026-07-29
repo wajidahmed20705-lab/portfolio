@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Wajid Ahmed</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="dot"></span> Wajid Ahmed
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="cases.html" class="nav-link">Case Studies</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="section" style="padding-top: calc(var(--header-height) + 3rem);">
+    <div class="container" style="max-width: 900px;">
+      
+      <h1 class="section-title">Get in Touch</h1>
+      <p class="section-subtitle">
+        Have a manual workflow or messy operational pipeline that needs streamlining? Let's review your exact bottleneck and see if we can automate it cleanly.
+      </p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;">
+        
+        <!-- Left Box: Direct Info -->
+        <div class="glass-card" style="padding: 2.25rem;">
+          <h2 style="font-size: 1.4rem; margin-bottom: 1.5rem;">Direct Channels</h2>
+          
+          <div style="margin-bottom: 1.75rem;">
+            <div style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase;">Primary Email</div>
+            <div style="font-size: 1.1rem; font-weight: 600; font-family: var(--font-mono); margin-top: 0.25rem;">wajid.ahmed@example.com</div>
+            <button class="btn btn-secondary" data-copy="wajid.ahmed@example.com" style="margin-top: 0.75rem; font-size: 0.85rem; padding: 0.4rem 0.8rem;">
+              📋 Copy Email Address
+            </button>
+          </div>
+
+          <div style="margin-bottom: 1.75rem;">
+            <div style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase;">GitHub Profile</div>
+            <a href="https://github.com/wajidahmed20705-lab" target="_blank" rel="noopener" style="font-size: 1rem; color: var(--accent-secondary); display: inline-block; margin-top: 0.25rem;">
+              github.com/wajidahmed20705-lab ↗
+            </a>
+          </div>
+
+          <div>
+            <div style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase;">LinkedIn Profile</div>
+            <a href="https://www.linkedin.com/in/wajid-ahmed-a4a5a1388/" target="_blank" rel="noopener" style="font-size: 1rem; color: var(--accent-secondary); display: inline-block; margin-top: 0.25rem;">
+              linkedin.com/in/wajid-ahmed-a4a5a1388 ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Box: Message Simulator Form -->
+        <div class="glass-card" style="padding: 2.25rem;">
+          <h2 style="font-size: 1.4rem; margin-bottom: 1.25rem;">Send a Scoping Request</h2>
+          
+          <form id="contact-form" onsubmit="handleFormSubmit(event)">
+            <div style="margin-bottom: 1rem;">
+              <label style="display: block; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.35rem;">Your Name</label>
+              <input type="text" required placeholder="e.g. Alex Smith" style="width: 100%; padding: 0.75rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); border-radius: var(--radius-sm); color: #fff; font-family: var(--font-main);">
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+              <label style="display: block; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.35rem;">Your Email</label>
+              <input type="email" required placeholder="alex@company.com" style="width: 100%; padding: 0.75rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); border-radius: var(--radius-sm); color: #fff; font-family: var(--font-main);">
+            </div>
+
+            <div style="margin-bottom: 1.5rem;">
+              <label style="display: block; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.35rem;">Project or Bottleneck Brief</label>
+              <textarea required rows="4" placeholder="Briefly describe the API or AI workflow project..." style="width: 100%; padding: 0.75rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); border-radius: var(--radius-sm); color: #fff; font-family: var(--font-main); resize: vertical;"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-center: center;">Send Message 🚀</button>
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <p style="font-weight: 600; color: var(--text-primary); margin-bottom: 0.25rem;">Wajid Ahmed</p>
+        <p>Software Engineer & AI Systems Developer • GitHub Pages Portfolio</p>
+      </div>
+      
+      <div class="social-links">
+        <a href="https://github.com/wajidahmed20705-lab" target="_blank" rel="noopener" class="social-link">🐙 GitHub</a>
+        <a href="https://www.linkedin.com/in/wajid-ahmed-a4a5a1388/" target="_blank" rel="noopener" class="social-link">💼 LinkedIn</a>
+        <a href="contact.html" class="social-link">✉️ Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      alert('Thank you! Your scoping request has been sent to Wajid Ahmed.');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>

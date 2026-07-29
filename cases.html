@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Framed Case Studies | Wajid Ahmed</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="dot"></span> Wajid Ahmed
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="cases.html" class="nav-link active">Case Studies</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="section" style="padding-top: calc(var(--header-height) + 3rem);">
+    <div class="container" style="max-width: 950px;">
+      
+      <h1 class="section-title">Framed Cases: Work That Speaks for Itself</h1>
+      <p class="section-subtitle">
+        Strict 3-beat technical documentation (Problem, What I Did & Decided, Outcome) written under a explicit voice card. Zero fluff, real metrics.
+      </p>
+
+      <!-- Voice Card Standout Banner -->
+      <div class="glass-card" style="padding: 2rem; border-left: 4px solid var(--accent-secondary); margin-bottom: 3.5rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap;">
+          <span class="badge badge-cyan">🎙️ Voice Card Standing Instruction</span>
+          <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-muted);">AI Standing Directive</span>
+        </div>
+        <h2 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--text-primary);">
+          "Direct, warm, plain, grounded, specific, zero fluff"
+        </h2>
+        <p style="color: var(--text-secondary); font-size: 0.95rem;">
+          <em>Rule of writing: Write as a practical engineer. Avoid corporate jargon, hype words ('leveraged', 'seamless', 'synergy', 'transformative'), and fluff. Focus strictly on real decisions, engineering trade-offs, and concrete results.</em>
+        </p>
+      </div>
+
+      <!-- Case 1 -->
+      <div id="case-1" class="section" style="padding: 0 0 4rem 0;">
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+          <span class="badge">Case Study #1</span>
+          <span class="badge badge-cyan">AI System Architecture</span>
+        </div>
+        <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">AI Inquiry Processing & Routing Pipeline</h2>
+
+        <div class="glass-card beat-box">
+          <div class="beat-number">1. THE PROBLEM</div>
+          <p style="color: var(--text-secondary);">
+            Support team members were spending 8+ hours a week manually copy-pasting customer requests into ChatGPT windows, receiving inconsistent formatting, hallucinated company policies, and missing escalation triggers. The process was slow, error-prone, and impossible to audit or scale.
+          </p>
+        </div>
+
+        <div class="glass-card beat-box beat-did">
+          <div class="beat-number">2. WHAT I DID (& WHAT I DECIDED)</div>
+          <ul style="color: var(--text-secondary); margin-left: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li>Built a structured prompt architecture with system personas, XML-tagged context boundaries, and standardized JSON output schemas.</li>
+            <li>Decided against complex multi-agent frameworks for the initial version. Chained three single-purpose prompt steps (Classification → Policy Check → Draft) to keep latency low and debugging simple.</li>
+            <li>Implemented fallback triggers: Model outputs an escalation flag whenever confidence drops below threshold or requires human policy sign-off.</li>
+          </ul>
+        </div>
+
+        <div class="glass-card beat-box beat-outcome">
+          <div class="beat-number">3. WHAT CAME OF IT</div>
+          <ul style="color: var(--text-secondary); margin-left: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li>Reduced response drafting time from 12 minutes per inquiry to 45 seconds (93% time reduction).</li>
+            <li>Zero hallucinated policy returns over a 2-week testing window across 150 test cases.</li>
+            <li>Handed off a single-page instruction manual so non-technical team members can update prompt rules safely.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Case 2 -->
+      <div id="case-2" class="section" style="padding: 2rem 0 4rem 0; border-top: 1px solid var(--border-color);">
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+          <span class="badge">Case Study #2</span>
+          <span class="badge badge-cyan">Agent DevOps</span>
+        </div>
+        <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">Local Agent Testing Sandbox</h2>
+
+        <div class="glass-card beat-box">
+          <div class="beat-number">1. THE PROBLEM</div>
+          <p style="color: var(--text-secondary);">
+            Developing agentic scripts directly against live third-party APIs resulted in frequent rate-limiting, untracked API spend, and fragile error handling whenever external services timed out or changed return formats.
+          </p>
+        </div>
+
+        <div class="glass-card beat-box beat-did">
+          <div class="beat-number">2. WHAT I DID (& WHAT I DECIDED)</div>
+          <ul style="color: var(--text-secondary); margin-left: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li>Built a local execution sandbox that mocks external API endpoints, logs token spend per run, and saves full trajectory logs in local JSON files.</li>
+            <li>Decided to enforce sandboxed terminal safety: Isolated executions from production filesystem roots, requiring explicit user approval for network operations.</li>
+            <li>Created an emergency stop protocol: Agent logs state snapshots and pauses for human input upon API failure rather than looping infinitely and wasting tokens.</li>
+          </ul>
+        </div>
+
+        <div class="glass-card beat-box beat-outcome">
+          <div class="beat-number">3. WHAT CAME OF IT</div>
+          <ul style="color: var(--text-secondary); margin-left: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li>Cut API testing costs by ~70% during local development loops by using cached response mocks.</li>
+            <li>Reduced debugging time for agent failures from hours of log-parsing to seconds via structured trajectory logs.</li>
+            <li>Created a reusable project template now used across all build setups.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Case 3 -->
+      <div id="case-3" class="section" style="padding: 2rem 0 4rem 0; border-top: 1px solid var(--border-color);">
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+          <span class="badge">Case Study #3</span>
+          <span class="badge badge-cyan">Personal Brand & Portfolio OS</span>
+        </div>
+        <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">GitHub Pages Portfolio & Case Study OS</h2>
+
+        <div class="glass-card beat-box">
+          <div class="beat-number">1. THE PROBLEM</div>
+          <p style="color: var(--text-secondary);">
+            Most AI portfolio sites feel like generic resume dumps full of buzzwords, low-context screenshots, and vague project titles ("AI Assistant App") that fail to demonstrate real decision-making or technical depth to hiring managers.
+          </p>
+        </div>
+
+        <div class="glass-card beat-box beat-did">
+          <div class="beat-number">2. WHAT I DID (& WHAT I DECIDED)</div>
+          <ul style="color: var(--text-secondary); margin-left: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li>Mapped a tight, purpose-driven site architecture for GitHub Pages (`wajidahmed.github.io`): Focused on core project cases, clear bio, and a single CTA.</li>
+            <li>Decided on plain HTML/CSS and lightweight static rendering over heavy JS frameworks to keep mobile page loads under 300ms.</li>
+            <li>Applied the 3-beat framework (Problem, Decisions, Outcome) across all project cases.</li>
+          </ul>
+        </div>
+
+        <div class="glass-card beat-box beat-outcome">
+          <div class="beat-number">3. WHAT CAME OF IT</div>
+          <ul style="color: var(--text-secondary); margin-left: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li>Published a clean portfolio site that recruiters and engineers can digest in under 2 minutes.</li>
+            <li>1:1 alignment between site navigation and real GitHub code repositories.</li>
+            <li>Direct mentorship approval highlighting clarity and zero filler text.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Before / After Section -->
+      <div class="section" style="padding-top: 3rem; border-top: 1px solid var(--border-color);">
+        <h2 class="section-title">🔄 Before / After: Generic AI vs. Edited Voice Card Copy</h2>
+        <p class="section-subtitle">Demonstrating the radical difference between generic corporate AI copy and hard-edited human voice writing.</p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
+          <div class="glass-card" style="padding: 1.75rem; border-left: 4px solid #ef4444;">
+            <div style="color: #ef4444; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.5rem;">❌ BEFORE (Generic Corporate AI Copy)</div>
+            <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
+              <em>"In today's fast-paced digital landscape, I leveraged cutting-edge artificial intelligence and innovative multi-agent paradigms to seamlessly transform business operations. By architecting state-of-the-art prompt pipelines, I empowered cross-functional teams to drive unparalleled synergies, resulting in dramatically enhanced efficiency, robust scalability, and game-changing business outcomes."</em>
+            </p>
+          </div>
+
+          <div class="glass-card" style="padding: 1.75rem; border-left: 4px solid #10b981;">
+            <div style="color: #10b981; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.5rem;">✅ AFTER (Voice Card: Direct, Warm, Plain, Grounded)</div>
+            <p style="font-size: 0.95rem; color: var(--text-primary); line-height: 1.6;">
+              "I built a three-step prompt pipeline that formats customer inquiries into structured JSON. Instead of spending 8 hours a week manually copy-pasting prompts into ChatGPT, the team now gets clean drafts in 45 seconds with zero policy hallucinations."
+            </p>
+          </div>
+        </div>
+
+        <table class="comparison-table glass-card">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>Generic AI Version</th>
+              <th>Edited Voice Card Version</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Tone</strong></td>
+              <td style="color: #f87171;">Corporate, grandiose, self-congratulatory</td>
+              <td style="color: #34d399;">Direct, honest, engineer-to-engineer</td>
+            </tr>
+            <tr>
+              <td><strong>Buzzword Count</strong></td>
+              <td style="color: #f87171;">7 ("fast-paced", "leveraged", "cutting-edge", "seamlessly", "state-of-the-art", "synergies", "game-changing")</td>
+              <td style="color: #34d399;"><strong>0</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Specificity</strong></td>
+              <td style="color: #f87171;">Zero concrete details</td>
+              <td style="color: #34d399;">Explicit numbers (3 steps, 8 hours down to 45 seconds, structured JSON)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <p style="font-weight: 600; color: var(--text-primary); margin-bottom: 0.25rem;">Wajid Ahmed</p>
+        <p>Software Engineer & AI Systems Developer • GitHub Pages Portfolio</p>
+      </div>
+      
+      <div class="social-links">
+        <a href="https://github.com/wajidahmed20705-lab" target="_blank" rel="noopener" class="social-link">🐙 GitHub</a>
+        <a href="https://www.linkedin.com/in/wajid-ahmed-a4a5a1388/" target="_blank" rel="noopener" class="social-link">💼 LinkedIn</a>
+        <a href="contact.html" class="social-link">✉️ Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

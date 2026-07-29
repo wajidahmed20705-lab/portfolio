@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Wajid Ahmed</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="dot"></span> Wajid Ahmed
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="cases.html" class="nav-link">Case Studies</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="section" style="padding-top: calc(var(--header-height) + 3rem);">
+    <div class="container" style="max-width: 900px;">
+      
+      <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
+        <span class="badge">Background & Bio</span>
+        <span class="badge badge-cyan">AI Fluency Track</span>
+      </div>
+
+      <h1 class="hero-title" style="font-size: 3rem; margin-bottom: 1.5rem;">
+        Hi, I'm <span class="gradient-text">Wajid Ahmed</span>.
+      </h1>
+
+      <div class="glass-card" style="padding: 2.5rem; margin-bottom: 3rem;">
+        <h2 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--accent-secondary);">Engineering Philosophy</h2>
+        <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.25rem;">
+          I build software backends, REST APIs, and AI workflow systems that eliminate manual friction without bloating the codebase. I believe in clean code, zero-dependency prototyping, explicit error boundaries, and plain writing.
+        </p>
+        <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7;">
+          Currently participating in the General AI Fluency track, focusing on turning ambiguous manual problems into reliable, reproducible, and sandboxed AI automation tools.
+        </p>
+      </div>
+
+      <!-- Key Focus Areas -->
+      <h2 class="section-title">Core Competencies & Stack</h2>
+      <p class="section-subtitle">The tools and methodologies I use daily to deliver software.</p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-bottom: 4rem;">
+        <div class="glass-card" style="padding: 1.5rem;">
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--accent-primary);">⚡ Backend Development</h3>
+          <p style="font-size: 0.9rem; color: var(--text-secondary);">
+            Python 3.14, FastAPI, Uvicorn, REST API Architecture, OpenAPI/Swagger Documentation, Pydantic validation schemas.
+          </p>
+        </div>
+
+        <div class="glass-card" style="padding: 1.5rem;">
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--accent-purple);">🤖 AI & Agentic Systems</h3>
+          <p style="font-size: 0.9rem; color: var(--text-secondary);">
+            Prompt Engineering, XML-tagged context boundaries, Trajectory Tracing, Local Mock Sandboxes, Fallback Guards.
+          </p>
+        </div>
+
+        <div class="glass-card" style="padding: 1.5rem;">
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--accent-secondary);">🌐 Modern Web UI</h3>
+          <p style="font-size: 0.9rem; color: var(--text-secondary);">
+            HTML5, Modern CSS3 (Glassmorphism, Flex/Grid, Dark Mode), Vanilla ES6 JavaScript, Mobile-first Layouts.
+          </p>
+        </div>
+      </div>
+
+      <!-- Contact Callout -->
+      <div style="text-align: center;">
+        <a href="contact.html" class="btn btn-primary">Connect With Me →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <p style="font-weight: 600; color: var(--text-primary); margin-bottom: 0.25rem;">Wajid Ahmed</p>
+        <p>Software Engineer & AI Systems Developer • GitHub Pages Portfolio</p>
+      </div>
+      
+      <div class="social-links">
+        <a href="https://github.com/wajidahmed20705-lab" target="_blank" rel="noopener" class="social-link">🐙 GitHub</a>
+        <a href="https://www.linkedin.com/in/wajid-ahmed-a4a5a1388/" target="_blank" rel="noopener" class="social-link">💼 LinkedIn</a>
+        <a href="contact.html" class="social-link">✉️ Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
