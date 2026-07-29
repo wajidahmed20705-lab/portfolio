@@ -51,7 +51,7 @@
           <div style="margin-bottom: 1.75rem;">
             <div style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase;">Primary Email</div>
             <div style="font-size: 1.1rem; font-weight: 600; font-family: var(--font-mono); margin-top: 0.25rem;">wajidahmed20705@gmail.com</div>
-            <button class="btn btn-secondary" data-copy="wajid.ahmed@example.com" style="margin-top: 0.75rem; font-size: 0.85rem; padding: 0.4rem 0.8rem;">
+            <button class="btn btn-secondary" data-copy="wajidahmed20705@gmail.com" style="margin-top: 0.75rem; font-size: 0.85rem; padding: 0.4rem 0.8rem;">
               📋 Copy Email Address
             </button>
           </div>
@@ -75,23 +75,23 @@
         <div class="glass-card" style="padding: 2.25rem;">
           <h2 style="font-size: 1.4rem; margin-bottom: 1.25rem;">Send a Scoping Request</h2>
           
-          <form id="contact-form" onsubmit="handleFormSubmit(event)">
+          <form id="contact-form">
             <div style="margin-bottom: 1rem;">
-              <label style="display: block; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.35rem;">Your Name</label>
-              <input type="text" required placeholder="e.g. Alex Smith" style="width: 100%; padding: 0.75rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); border-radius: var(--radius-sm); color: #fff; font-family: var(--font-main);">
+              <label for="name" style="display: block; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.35rem;">Your Name</label>
+              <input id="name" name="name" type="text" required placeholder="e.g. Alex Smith" style="width: 100%; padding: 0.75rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); border-radius: var(--radius); color: inherit;">
             </div>
 
             <div style="margin-bottom: 1rem;">
-              <label style="display: block; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.35rem;">wajidahmed20705@gmail.com</label>
-              <input type="email" required placeholder="alex@company.com" style="width: 100%; padding: 0.75rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); border-radius: var(--radius-sm); color: #fff; font-family: var(--font-main);">
+              <label for="email" style="display: block; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.35rem;">Your Email</label>
+              <input id="email" name="email" type="email" required placeholder="alex@company.com" style="width: 100%; padding: 0.75rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); border-radius: var(--radius); color: inherit;">
             </div>
 
             <div style="margin-bottom: 1.5rem;">
-              <label style="display: block; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.35rem;">Project or Bottleneck Brief</label>
-              <textarea required rows="4" placeholder="Briefly describe the API or AI workflow project..." style="width: 100%; padding: 0.75rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); border-radius: var(--radius-sm); color: #fff; font-family: var(--font-main); resize: vertical;"></textarea>
+              <label for="message" style="display: block; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.35rem;">Project or Bottleneck Brief</label>
+              <textarea id="message" name="message" required rows="4" placeholder="Briefly describe the API or AI workflow project..." style="width: 100%; padding: 0.75rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); border-radius: var(--radius); color: inherit;"></textarea>
             </div>
 
-            <button type="submit" class="btn btn-primary" style="width: 100%; justify-center: center;">Send Message 🚀</button>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message 🚀</button>
           </form>
         </div>
 
@@ -118,11 +118,37 @@
 
   <script src="js/main.js"></script>
   <script>
-    function handleFormSubmit(e) {
-      e.preventDefault();
-      alert('Thank you! Your scoping request has been sent to Wajid Ahmed.');
-      e.target.reset();
-    }
+    // Attach a submit handler to the contact form to ensure consistent behavior
+    document.addEventListener('DOMContentLoaded', function () {
+      var form = document.getElementById('contact-form');
+      if (!form) return;
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        // Optionally, you can collect form values here and send them to a server
+        alert('Thank you! Your scoping request has been sent to Wajid Ahmed.');
+        form.reset();
+      });
+
+      // Optional: handle the copy email button if JS in main.js doesn't already
+      var copyBtn = document.querySelector('.btn.btn-secondary[data-copy]');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var email = copyBtn.getAttribute('data-copy');
+          if (!navigator.clipboard) {
+            // fallback
+            var el = document.createElement('textarea');
+            el.value = email;
+            document.body.appendChild(el);
+            el.select();
+            try { document.execCommand('copy'); } catch (err) { /* ignore */ }
+            document.body.removeChild(el);
+          } else {
+            navigator.clipboard.writeText(email).catch(function () {/* ignore */});
+          }
+        });
+      }
+    });
   </script>
 </body>
 </html>
